@@ -29,4 +29,5 @@ https://tanstack.com/
 
 Валидация в React:
 
+https://zod.dev/
 
