@@ -33,3 +33,4 @@ https://zod.dev/
 
 https://react-hook-form.com/get-started
 
+https://arghyas-portfolio.vercel.app/blog/react/[ReactHookForm-and-Zod](https://arghyas-portfolio.vercel.app/blog/react/ReactHookForm-and-Zod)
