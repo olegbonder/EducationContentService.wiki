@@ -38,3 +38,7 @@ https://arghyas-portfolio.vercel.app/blog/react/[ReactHookForm-and-Zod](https://
 Фильтрация данных:
 
 https://www.npmjs.com/package/use-debounce
+
+Глобальный менеджер состояний:
+
+https://ru.react.js.org/docs/context.html
