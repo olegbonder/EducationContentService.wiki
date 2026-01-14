@@ -42,3 +42,5 @@ https://www.npmjs.com/package/use-debounce
 Глобальный менеджер состояний:
 
 https://ru.react.js.org/docs/context.html
+
+https://metanit.com/web/react/5.3.php
