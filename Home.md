@@ -44,3 +44,5 @@ https://www.npmjs.com/package/use-debounce
 https://ru.react.js.org/docs/context.html
 
 https://metanit.com/web/react/5.3.php
+
+https://habr.com/ru/companies/otus/articles/878586/
