@@ -41,8 +41,16 @@ https://www.npmjs.com/package/use-debounce
 
 Глобальный менеджер состояний:
 
+UseContext:
+
 https://ru.react.js.org/docs/context.html
 
+Redux:
+
 https://metanit.com/web/react/5.3.php
+
+Zustand:
+
+https://zustand.docs.pmnd.rs/getting-started/introduction
 
 https://habr.com/ru/companies/otus/articles/878586/
