@@ -54,3 +54,7 @@ Zustand:
 https://zustand.docs.pmnd.rs/getting-started/introduction
 
 https://habr.com/ru/companies/otus/articles/878586/
+
+Сохранение глобального состояния в localStorage:
+
+https://zustand.docs.pmnd.rs/guides/beginner-typescript#persist-middleware
